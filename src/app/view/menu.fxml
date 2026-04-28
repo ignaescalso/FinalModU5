@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="app.controller.MenuController">
+      
+      <children>
+      <Label text="Bienvenido!"/>
+      <Button text="Gestión de Alumnos" onAction="#ingresarAlumnoList"/>
+      <Button text="Gestión de Cursos" onAction="#ingresarCursoList"/>
+      <Button text="Cerrar sesión" onAction="#VolverLogin"/> 
+      </children>
+      
+      </VBox>

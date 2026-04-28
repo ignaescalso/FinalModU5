@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="app.controller.CursosController">
+      
+<children>
+      
+    <Label fx:id="lblAgregarCurso" text="Agregar Curso"/>
+      
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="txtCursoName" promptText="Curso"/>
+        <TextField fx:id="txtCursoHoras" promptText="Horas"/>
+      
+        <Button text="Agregar"
+                onAction="#agregarCurso"
+                prefWidth="120"/>
+    </HBox>
+      
+    <Label fx:id="lblError" textFill="red"/>
+      
+    <TableView fx:id="cursoTabla"
+               prefWidth="500"
+               prefHeight="250">
+               
+        <columns>
+            <TableColumn fx:id="colCurso" text="Curso" prefWidth="166"/> 
+            <TableColumn fx:id="colHoras" text="Horas" prefWidth="166"/>
+        </columns>
+        
+    </TableView> 
+    
+    <Button text="Eliminar"
+            onAction="#eliminarCurso"
+            prefWidth="120"/>       				
+     
+    <Button text="Volver"
+            onAction="#volverMenu"
+            prefWidth="120"/>
+        
+</children>
+</VBox>

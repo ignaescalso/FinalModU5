@@ -1,0 +1,89 @@
+/* ===== ROOT ===== */
+.root {
+    -fx-background-color: #f4f6f9;
+    -fx-font-family: "Segoe UI";
+	-fx-padding: 20;
+}
+
+/* ===== TITULOS ===== */
+.label {
+    -fx-font-size: 14px;
+}
+
+.title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* ===== INPUTS ===== */
+.text-field, .password-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #dcdcdc;
+}
+
+/* ===== BOTONES ===== */
+.button {
+    -fx-background-color: #3a86ff;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+}
+
+.button:hover {
+    -fx-background-color: #265df2;
+}
+
+/* Botón eliminar */
+.btn-eliminar {
+    -fx-background-color: #ef476f;
+}
+
+/* ===== TABLA ===== */
+.table-view {
+    -fx-border-color: #dcdcdc;
+    -fx-background-radius: 6;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #3a86ff;
+    -fx-text-fill: white;
+}
+
+/* ===== ERROR ===== */
+#lblError {
+    -fx-text-fill: #d90429;
+    -fx-font-weight: bold;
+}
+
+/* ===== LOGIN CONTENEDOR ===== */
+.login-box {
+    -fx-background-color: white;
+    -fx-padding: 30;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+
+/* ===== TITULO LOGIN ===== */
+.login-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+/* ===== INPUTS ===== */
+.text-field, .password-field {
+    -fx-font-size: 14px;
+    -fx-pref-width: 200;
+}
+
+/* ===== BOTON LOGIN ===== */
+.btn-login {
+    -fx-background-color: #3a86ff;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 6;
+}
+
+.btn-login:hover {
+    -fx-background-color: #265df2;
+}
